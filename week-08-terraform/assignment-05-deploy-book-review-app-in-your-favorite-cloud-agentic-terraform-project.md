@@ -6,9 +6,9 @@ Part of the DevOps Micro Internship (DMI) with Agentic AI
 
 ## Student Details
 
-**Full Name:** Add your full name here  
-**Cloud Platform:** AWS or Azure  
-**GitHub Repository URL:** Add your repository URL here  
+**Full Name:** Ransford Selorm Dzandu
+**Cloud Platform:** AWS  
+**GitHub Repository URL:** https://github.com/ransfordselormdzandu 
 **Public Application URL / Load-Balancer DNS:** Add the public URL or DNS here
 
 ---
@@ -31,7 +31,7 @@ Prepare the Book Review App project and configure the provided Claude Code Agent
 
 Add a screenshot of the project `CLAUDE.md` showing the three-tier architecture, security boundaries, Terraform requirements, and human-approval rules.
 
-
+![alt text](screenshots/05_01_b.png)
 
 ---
 
@@ -39,7 +39,8 @@ Add a screenshot of the project `CLAUDE.md` showing the three-tier architecture,
 
 Add a screenshot showing the Terraform Engineer subagent configuration.
 
-
+![alt text](screenshots/05_02_a.png)
+![alt text](screenshots/05_02_b.png)
 
 ---
 
@@ -47,7 +48,7 @@ Add a screenshot showing the Terraform Engineer subagent configuration.
 
 Add a screenshot showing the Architecture and Security Reviewer subagent configuration.
 
-
+![alt text](screenshots/05_03_a.png)
 
 ---
 
@@ -55,7 +56,7 @@ Add a screenshot showing the Architecture and Security Reviewer subagent configu
 
 Add a screenshot showing Terraform MCP connected and available.
 
-
+![alt text](screenshots/05_04.png)
 
 ---
 
@@ -63,7 +64,7 @@ Add a screenshot showing Terraform MCP connected and available.
 
 Add a screenshot showing the configured Claude Code validation hooks.
 
-
+![alt text](screenshots/05_05.png)
 
 ---
 
@@ -90,7 +91,7 @@ The diagram must show:
 
 ## Architecture Diagram
 
-Add the completed architecture diagram here.
+[alt text](screenshots/BR-Architecture-Diagram.png)
 
 ---
 
@@ -106,7 +107,7 @@ Create the modular Terraform project and implement the network and security laye
 
 Add a screenshot showing the modular Terraform project structure.
 
-
+![alt text](screenshots/05_06.png)
 
 ---
 
@@ -114,7 +115,9 @@ Add a screenshot showing the modular Terraform project structure.
 
 Add a screenshot showing the six-subnet architecture across two availability locations.
 
-
+![alt text](screenshots/05_07_a.png)
+![alt text](screenshots/05_07_b.png)
+![alt text](screenshots/05_07_c.png)
 
 ---
 
@@ -122,7 +125,7 @@ Add a screenshot showing the six-subnet architecture across two availability loc
 
 Add a screenshot showing the public and private tier separation, including routing and security boundaries.
 
-
+![alt text](screenshots/05_07_d.png)
 
 ---
 
@@ -138,7 +141,8 @@ Deploy the public and internal load balancers and the Web and Application comput
 
 Add a screenshot showing the Web and Application compute resources in their required subnets.
 
-
+![alt text](screenshots/05_09_a.png)
+![alt text](screenshots/05_09_b.png)
 
 ---
 
@@ -146,7 +150,8 @@ Add a screenshot showing the Web and Application compute resources in their requ
 
 Add a screenshot showing the internet-facing public load balancer.
 
-
+![alt text](screenshots/05_10.png)
+![alt text](screenshots/05_10_b.png)
 
 ---
 
@@ -154,7 +159,7 @@ Add a screenshot showing the internet-facing public load balancer.
 
 Add a screenshot showing the private internal load balancer.
 
-
+![alt text](screenshots/05_11.png)
 
 ---
 
@@ -162,7 +167,7 @@ Add a screenshot showing the private internal load balancer.
 
 Add a screenshot showing healthy target groups or backend pools.
 
-
+![alt text](screenshots/05_12.png)
 
 ---
 
@@ -178,7 +183,7 @@ Deploy a private, highly available managed MySQL database with a read replica an
 
 Add a screenshot showing the managed MySQL database deployment.
 
-Add your screenshot here.
+![alt text](screenshots/05_13.png)
 
 ---
 
@@ -186,7 +191,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Multi-AZ or high-availability configuration.
 
-Add your screenshot here.
+![alt text](screenshots/05_14.png)
 
 ---
 
@@ -194,7 +199,7 @@ Add your screenshot here.
 
 Add a screenshot showing the read replica configuration.
 
-Add your screenshot here.
+![alt text](screenshots/05_15.png)
 
 ---
 
@@ -202,7 +207,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the database is private and accepts MySQL traffic only from the Application Tier.
 
-Add your screenshot here.
+![alt text](screenshots/05_16.png)
 
 ---
 
@@ -218,7 +223,7 @@ Validate the Terraform configuration, review the execution plan using both Agent
 
 Add a screenshot showing successful `terraform validate` output.
 
-Add your screenshot here.
+![alt text](screenshots/05_17.png)
 
 ---
 
@@ -226,7 +231,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform plan output.
 
-Add your screenshot here.
+![alt text](screenshots/05_18.png)
 
 ---
 
@@ -234,7 +239,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+![alt text](screenshots/05_19.png)
 
 ---
 
@@ -250,7 +255,7 @@ Deploy and configure the Book Review App across the Web, Application, and Databa
 
 Add a screenshot showing the Book Review App homepage through the public endpoint.
 
-Add your screenshot here.
+![alt text](screenshots/05_20.png)
 
 ---
 
@@ -258,7 +263,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful login or authentication.
 
-Add your screenshot here.
+![alt text](screenshots/05_21.png)
 
 ---
 
@@ -266,7 +271,7 @@ Add your screenshot here.
 
 Add a screenshot showing the book listing or book details.
 
-Add your screenshot here.
+![alt text](screenshots/05_22.png)
 
 ---
 
@@ -274,7 +279,7 @@ Add your screenshot here.
 
 Add a screenshot showing the review functionality working successfully.
 
-Add your screenshot here.
+![alt text](screenshots/05_23.png)
 
 ---
 
@@ -282,7 +287,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the backend or API is working successfully.
 
-Add your screenshot here.
+![alt text](screenshots/05_24.png)
 
 ---
 
@@ -290,11 +295,11 @@ Add your screenshot here.
 
 Add a screenshot showing successful database reads and writes.
 
-Add your screenshot here.
+![alt text](screenshots/05_25.png)
 
 ## Public Application URL
 
-**Public Application URL / DNS:** Add the working public application URL or load-balancer DNS here
+3.81.42.144
 
 ---
 
@@ -312,7 +317,7 @@ You do not need to submit your complete Claude Code conversation history. Includ
 
 Add a screenshot showing one useful example of AI-assisted Terraform generation or improvement.
 
-Add your screenshot here.
+![alt text](screenshots/05_26.png)
 
 ---
 
@@ -320,7 +325,7 @@ Add your screenshot here.
 
 Add a screenshot showing one structured architecture or security review result.
 
-Add your screenshot here.
+![alt text](screenshots/05_27.png)
 
 ---
 
@@ -328,7 +333,7 @@ Add your screenshot here.
 
 Add a screenshot showing one AI-assisted troubleshooting interaction based on collected evidence.
 
-Add your screenshot here.
+![alt text](screenshots/05_28.png)
 
 ---
 
@@ -367,67 +372,67 @@ Reflect on the architecture, Terraform implementation, and Agentic AI workflow. 
 
 ### 1. Why did you separate the Web, Application, and Database tiers?
 
-Write your answer here.
+To separate responsibilities, improve security, and make the application easier to manage and scale.
 
 ### 2. Why is the Application Tier private?
 
-Write your answer here.
+To prevent direct internet access and allow only approved traffic through the internal load balancer.
 
 ### 3. Why is MySQL private?
 
-Write your answer here.
+To protect the database from direct internet access and allow connections only from the Application Tier.
 
 ### 4. Why are multiple Availability Zones used?
 
-Write your answer here.
+To improve availability by spreading resources across separate Availability Zones and reducing the impact of a single-zone failure.
 
 ### 5. What is the difference between Multi-AZ/high availability and a read replica?
 
-Write your answer here.
+Multi-AZ provides a standby database for failover, while a read replica handles read requests to reduce the workload on the main database.
 
 ## Terraform
 
 ### 6. How did you divide your Terraform into modules?
 
-Write your answer here.
+I separated the infrastructure into modules for networking, security, compute, load balancing, database, and storage.
 
 ### 7. How do the modules communicate through variables and outputs?
 
-Write your answer here.
+Variables pass required values into modules, while outputs share created resource information with other modules.
 
 ### 8. What did you specifically check in `terraform plan`?
 
-Write your answer here.
+I checked the resources Terraform would create, their configurations, security rules, networking, and any unexpected changes or deletions.
 
 ## Agentic AI
 
 ### 9. What was the purpose of `CLAUDE.md`?
 
-Write your answer here.
+It provided Claude with the project requirements, architecture, coding guidelines, and instructions to follow.
 
 ### 10. What work did the Terraform Engineer subagent perform?
 
-Write your answer here.
+It helped create and organize Terraform modules and configure the AWS infrastructure.
 
 ### 11. What did the Architecture and Security Reviewer identify?
 
-Write your answer here.
+It reviewed the architecture and identified security gaps, configuration issues, and areas for improvement.
 
 ### 12. Why did you use Terraform MCP instead of relying only on Claude's existing Terraform knowledge?
 
-Write your answer here.
+Terraform MCP gave Claude access to specialized Terraform tools to inspect configurations and perform more reliable checks.
 
 ### 13. What was the purpose of your validation hooks?
 
-Write your answer here.
+They helped automatically check Terraform changes and catch errors before deployment.
 
 ### 14. Describe one real issue Claude helped you troubleshoot.
 
-Write your answer here.
+Claude helped me identify and fix a frontend API connection issue that prevented the application from displaying books correctly.
 
 ### 15. Describe one recommendation you reviewed, modified, or rejected instead of accepting blindly.
 
-Write your answer here.
+I reviewed the recommendation to enable Multi-AZ and add a read replica, but kept a reduced-cost configuration after discussing the AWS limitations with my supervisors.
 
 ---
 
@@ -441,7 +446,7 @@ Write the post in your own words, include at least one project image or other pr
 
 ## LinkedIn Post URL
 
-**LinkedIn Post URL:** Add your LinkedIn post URL here
+**LinkedIn Post URL:** 
 
 ---
 
