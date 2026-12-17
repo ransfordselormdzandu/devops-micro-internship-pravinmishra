@@ -9,7 +9,7 @@ Part of the DevOps Micro Internship (DMI) with Agentic AI
 **Full Name:** Ransford Selorm Dzandu
 **Cloud Platform:** AWS  
 **GitHub Repository URL:** https://github.com/ransfordselormdzandu 
-**Public Application URL / Load-Balancer DNS:** Add the public URL or DNS here
+**Public Application URL / Load-Balancer DNS:** 3.81.42.144
 
 ---
 
